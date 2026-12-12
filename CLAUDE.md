@@ -17,7 +17,7 @@ A React-based trivia game built with Tailwind CSS v4.
 
 ## Code Standards
 
-Detailed preferences are stored in this project's Claude Code memories. In summary:
+Detailed preferences are stored in global Claude Code memories (`~/.claude/memory/`). In summary:
 
 - TypeScript strictness: no `any`, no error suppression
 - Tailwind v4 syntax exclusively
